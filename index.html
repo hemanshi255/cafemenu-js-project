@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cafe Menu</title>
+    <link rel="stylesheet" href="cafemenu.css" />
+  </head>
+  <body>
+    <div class="menu">
+      <main>
+        <h1>CAMPER CAFE</h1>
+        <p class="established">Est. 2020</p>
+        <hr />
+        <section>
+          <h2>Coffee</h2>
+          <img
+            src="https://cdn.freecodecamp.org/curriculum/css-cafe/coffee.jpg"
+            alt="coffee icon"
+          />
+          <div class="menu-list">
+            <ul class="flex">
+              <li>
+                <a href="">americano</a><button id="btn-1">170 Rs.</button>
+              </li>
+              <li>
+                <a href="">cappucino</a><button id="btn-2">200 Rs.</button>
+              </li>
+              <li><a href="">mocha</a><button id="btn-3">150 Rs.</button></li>
+              <li>
+                <a href="">white mocha</a><button id="btn-4">230 Rs.</button>
+              </li>
+              <li><a href="">brave</a><button id="btn-5">210 Rs.</button></li>
+            </ul>
+          </div>
+        </section>
+        <section>
+          <h2>Desserts</h2>
+          <img
+            src="https://cdn.freecodecamp.org/curriculum/css-cafe/pie.jpg"
+            alt="pie icon"
+          />
+          <div class="menu-list">
+            <ul class="flex">
+              <li>
+                <a href="">Cherry Pie</a><button id="btn-6">100 Rs.</button>
+              </li>
+              <li>
+                <a href="">Cheesecake</a><button id="btn-7">120 Rs.</button>
+              </li>
+              <li>
+                <a href="">Cinnamon Roll</a><button id="btn-8">200 Rs.</button>
+              </li>
+            </ul>
+          </div>
+        </section>
+      </main>
+      <hr class="bottom-line" />
+      <footer>
+        <p id="total-price">Total : 0 Rs.</p>
+      </footer>
+    </div>
+
+    <script>
+      let total = 0;
+
+      let btn1 = document.querySelector("#btn-1");
+      let btn2 = document.querySelector("#btn-2");
+      let btn3 = document.querySelector("#btn-3");
+      let btn4 = document.querySelector("#btn-4");
+      let btn5 = document.querySelector("#btn-5");
+      let btn6 = document.querySelector("#btn-6");
+      let btn7 = document.querySelector("#btn-7");
+      let btn8 = document.querySelector("#btn-8");
+
+      let totalPrice = document.querySelector("#total-price");
+
+      btn1.addEventListener("click", function () {
+        total += 170;
+        totalPrice.innerText = "Total : " + total + " " + "Rs.";
+      });
+
+      btn2.addEventListener("click", function () {
+        total += 200;
+        totalPrice.innerText = "Total : " + total + " " + "Rs.";
+      });
+
+      btn3.addEventListener("click", function () {
+        total += 150;
+        totalPrice.innerText = "Total : " + total + " " + "Rs.";
+      });
+
+      btn4.addEventListener("click", function () {
+        total += 230;
+        totalPrice.innerText = "Total : " + total + " " + "Rs.";
+      });
+
+      btn5.addEventListener("click", function () {
+        total += 210;
+        totalPrice.innerText = "Total : " + total + " " + "Rs.";
+      });
+
+      btn6.addEventListener("click", function () {
+        total += 100;
+        totalPrice.innerText = "Total : " + total + " " + "Rs.";
+      });
+
+      btn7.addEventListener("click", function () {
+        total += 120;
+        totalPrice.innerText = "Total : " + total + " " + "Rs.";
+      });
+
+      btn8.addEventListener("click", function () {
+        total += 200;
+        totalPrice.innerText = "Total : " + total + " " + "Rs.";
+      });
+    </script>
+  </body>
+</html>
